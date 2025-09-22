@@ -1,0 +1,54 @@
+# Byte-compiled / optimized / compiled files
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+*.pyc
+*.pyd
+*.pyo
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+develop-eggs/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.txt
+# Poetry
+.venv/
+poetry.lock
+# PDM
+.pdm-build/
+__pypackages__/
+# Pipenv
+.venv/
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Editors
+.idea/  # IntelliJ IDEA / PyCharm
+.vscode/ # VS Code
+*.sublime-project
+*.sublime-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db

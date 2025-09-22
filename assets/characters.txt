@@ -1,0 +1,8 @@
+Captain America,Pretoria,Persistent,Sentimental
+Thor,Johannesburg,Curious,low self-esteem
+Iron Man,Bloemfontein,tech savvy,alcoholism
+Peter Parker,Cape Town,Hyper-sensitive,poor-driving-skills
+Hulk,Polokwane,Stronger,Overconfident
+
+
+

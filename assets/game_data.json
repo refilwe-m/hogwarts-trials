@@ -1,0 +1,109 @@
+{
+  "rooms": {
+    "Library": {
+      "description": "You are in the Restricted Section of the Hogwarts Library. The smell of old parchment fills the air. A dusty book glows faintly on a nearby shelf.",
+      "exits": [{
+        "name": "Potion Storeroom",
+        "icon": "🟩"
+      }],
+      "items": [
+        {
+          "name": "Glowing Book",
+          "icon": "📖"
+        }
+      ]
+    },
+    "Potion Storeroom": {
+      "description": "Shelves of dusty bottles line the stone walls. A cauldron still steams in the corner.",
+      "exits": [{
+        "name": "Library",
+        "icon": "🟫"
+      },
+      {
+        "name": "Ravenclaw Chamber",
+        "icon": "🦅"
+      },
+      {
+        "name": "Mirror Hallway",
+        "icon": "🪞"
+      }],
+      "items": [
+        {
+          "name":"Truth Serum",
+          "icon": "🧪"
+        },
+        {
+          "name": "Silver Ladle",
+          "icon": "🥄"
+        }
+      ]
+    },
+    "Ravenclaw Chamber": {
+      "description": "A tall bronze door asks a riddle before you may enter. The room beyond is circular with blue silks and a pedestal in the center.",
+      "exits": [{
+        "name": "Potion Storeroom",
+        "icon":"🟩"
+      }],
+      "items": [
+        {
+          "name": "Diadem of Wit",
+          "icon": "🧠"
+        }
+      ]
+    },
+    "Mirror Hallway": {
+      "description": "Enchanted mirrors reflect hundreds of versions of yourself, some looking back with knowing eyes.",
+      "exits": [
+        {
+          "name": "Potion Storeroom",
+          "icon": "🟩"
+        },
+        {
+          "name": "Hufflepuff Garden",
+          "icon": "🦡"
+        }
+      ],
+      "items": []
+    },
+    "Hufflepuff Garden": {
+      "description": "You step into a lush underground greenhouse. Glowing plants sway gently, and a small creature watches you from behind a flowerpot.",
+      "exits": [{
+        "name": "Mirror Hallway",
+        "icon": "🪞"
+      },
+      {
+        "name": "Gryffindor Arena",
+        "icon": "🟧"
+      }
+    
+    ],
+      "items": [
+        {
+          "name": "Medallion of Loyalty",
+          "icon": "🦡"
+        }
+      ]
+    },
+    "Gryffindor Arena": {
+      "description": "Torches flare as you enter a circular stone arena. A voice calls out: 'Only the brave may continue!'",
+      "exits": {
+        "west": "Hufflepuff Garden",
+        "north": "Room of Secrets"
+      },
+      "items": [
+        {
+          "name": "Heart of Courage",
+          "icon": "🦁"
+        }
+      ]
+    },
+    "Room of Secrets": {
+      "description": "Massive stone doors with three carved slots: a diadem, a medallion, and a heart. This is the final trial.",
+      "exits": [{
+        "name": "Gryffindor Arena",
+        "icon": "🟧"
+      }],
+      "items": []
+    }
+  }
+}
